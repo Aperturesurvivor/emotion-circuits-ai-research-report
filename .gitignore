@@ -1,0 +1,30 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Independently versioned upstream research repositories.
+external/
+
+# Downloaded weights and generated experiment artifacts.
+artifacts/
+models/
+wandb/
+
+# Paper build products.
+paper/build/
+paper/*.aux
+paper/*.bbl
+paper/*.bcf
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.run.xml
+paper/*.synctex.gz
+
+# Local secrets.
+.env

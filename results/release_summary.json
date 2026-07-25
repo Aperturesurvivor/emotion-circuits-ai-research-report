@@ -1,0 +1,24 @@
+{
+  "models": [
+    {
+      "all_emotions_pass_h3": false,
+      "best_layer": 17,
+      "causal_target_probability_gain": 0.013263139951353272,
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "parameter_scale_b": 0.5,
+      "probe_balanced_accuracy": 0.6013253107085416,
+      "probe_bootstrap_high": 0.6571860189732227,
+      "probe_bootstrap_low": 0.5447002787273858
+    },
+    {
+      "all_emotions_pass_h3": false,
+      "best_layer": 27,
+      "causal_target_probability_gain": 0.0015492791038316984,
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "parameter_scale_b": 1.5,
+      "probe_balanced_accuracy": 0.7008921759799723,
+      "probe_bootstrap_high": 0.7508910244796987,
+      "probe_bootstrap_low": 0.6485633005115555
+    }
+  ]
+}

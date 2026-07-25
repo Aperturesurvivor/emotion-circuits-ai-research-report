@@ -1,0 +1,3 @@
+model_id,parameter_scale_b,best_layer,probe_balanced_accuracy,probe_bootstrap_low,probe_bootstrap_high,causal_target_probability_gain,all_emotions_pass_h3
+Qwen/Qwen2.5-0.5B-Instruct,0.5,17,0.6013253107085416,0.5447002787273858,0.6571860189732227,0.013263139951353272,False
+Qwen/Qwen2.5-1.5B-Instruct,1.5,27,0.7008921759799723,0.6485633005115555,0.7508910244796987,0.0015492791038316984,False
